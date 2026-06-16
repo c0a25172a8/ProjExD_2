@@ -28,6 +28,7 @@ def check_bound(rct: pg.Rect) -> tuple[bool, bool]:
         tate = False
     return yoko, tate
 
+#修正案の改行
 def gameover(screen: pg.Surface) -> None:
     black_img = pg.Surface((WIDTH, HEIGHT))
     pg.draw.rect(black_img, (0, 0, 0), pg.Rect(0, 0, WIDTH, HEIGHT))
@@ -43,7 +44,6 @@ def gameover(screen: pg.Surface) -> None:
     cry_img = pg.image.load("fig/8.png")
     screen.blit(cry_img, [420, 280])
     screen.blit(cry_img, [670, 280])
-    
     pg.display.update()
     time.sleep(5)
 
